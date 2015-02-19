@@ -1,6 +1,6 @@
 #### Description
 
-Elements are HUD entities stored in [[elements files|Riot-Elements-Files]]. Each is representing a HUD object on a screen similarly like HTML tags represent objects rendered on a web page. Each element has it's [[parameters|Riot-parameters]] depending on their [[types|Riot-Element-Types]]
+Elements are HUD entities stored in [[elements files|Riot-Elements-Files]]. Each is representing a HUD object on a screen similarly like HTML tags represent objects rendered on a web page. Each element has it's [[properties|Riot-Properties]] depending on their [[types|Riot-Element-Types]]
 
 #### Types of Elements
 
