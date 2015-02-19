@@ -1,7 +1,7 @@
-Each of the line responds to a file located under `.../hud/elements/*.ini`
-##### List files are located under
+List files contain information about which elements containing files to load into currently selected schema. Each of the line responds to a file located under `.../hud/elements/*.ini`
+##### Location
     <RiotArchive>/data/menu/hud/
-##### Example files
+##### Example file
     .../hud/elementlistnormal.ini
 Is a file that's responsible for elements to be loaded in most game cases, when hud is not flipped. It contains:
 
