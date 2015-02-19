@@ -17,3 +17,5 @@ Properties describe what hud [[elements|Riot-Elements]] are, where they are, how
 * [[Texture|Riot-Texture-Property]] - is a name of texture file, or resource, the element is using
 * [[UV|Riot-UV-Property]] - describes the area of the texture on the texture file or resource
 * [[Effect|Riot-Effect-Property]] - determines type of the effect or animation
+
+TODO: Add more
