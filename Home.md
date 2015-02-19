@@ -1,5 +1,5 @@
 # Basic Concepts
-## [[Riot Ini Structure|ini-files-structure]]
+## [[Riot Ini Structure|Riot-File-Structure]]
 ### [[Riot List Files|Riot-Element-Lists]]
 ### [[Riot Elements Files|ini-files-elements]]
 #### [[Properties and Values|ini-properties]]
