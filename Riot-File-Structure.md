@@ -1,6 +1,6 @@
 Riot files are split into a few types, the ones that are interesting for hudEdit are:
 
-#### [[Element Lists|ini-files-lists]]
+#### [[Element Lists|Riot-Element-Lists]]
 Element lists contain information about which [[elements containing files|ini-files-elements]] to load into currently selected schema. 
 #### [[Element files|ini-files-elements]]
 Files containing a group of HUD [[elements|ini-elements]], usually grouped by their placement, because offset value allows for easy adjustments
