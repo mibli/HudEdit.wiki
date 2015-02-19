@@ -1,6 +1,6 @@
 # Basic Concepts
 ## [[Riot Ini Structure|ini-files-structure]]
-### [[Riot List Files|ini-files-lists]]
+### [[Riot List Files|Riot-Element-Lists]]
 ### [[Riot Elements Files|ini-files-elements]]
 #### [[Properties and Values|ini-properties]]
 ### [[Riot Graphics File|ini-files-atlas]]
