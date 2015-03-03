@@ -5,12 +5,12 @@ The [HudEdit 2|HudEdit-2] architecture is based on [Layered Application Guidelin
 ### Layers:
 
 #### 1. Presentation - Qt GUI
-##### * Model-Service-Controller UI
+##### Model-Service-Controller UI
 #### 2. Services
-* Logging
-* History
+##### Logging
+##### History
 #### 3. Business
-* Edit Commands
+##### Edit Commands
 #### 4. Data
-* File handling
-* Preferences & Parameters handling
+##### File handling
+##### Preferences & Parameters handling
