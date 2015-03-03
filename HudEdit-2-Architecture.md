@@ -3,14 +3,13 @@ The [HudEdit 2|HudEdit-2] architecture is based on [Layered Application Guidelin
 ![Standard Application Architecture Structure](https://i-msdn.sec.s-msft.com/dynimg/IC351012.png)
 
 ### Layers:
-
-#### 1. Presentation - Qt GUI
+#### Presentation - Qt GUI
 ##### Model-Service-Controller UI
-#### 2. Services
+#### Services
 ##### Logging
 ##### History
-#### 3. Business
+#### Business
 ##### Edit Commands
-#### 4. Data
+#### Data
 ##### File handling
 ##### Preferences & Parameters handling
